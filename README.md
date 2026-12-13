@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Final-year B.Tech student · Computer Science with Big Data Analytics @ NSUT, Delhi</b><br/>
-  Backend-focused full-stack developer working with Node.js, Express, MongoDB, Python and C++
+  Full-stack developer working with MongoDB, Express, React, Node.js, Python and C++
 </p>
 
 <p align="center">
