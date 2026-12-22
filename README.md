@@ -31,7 +31,7 @@
 | **Smart Dialer** | Outbound call dialer where predictive pacing is capped by a deterministic safety controller | Python, FastAPI, MongoDB, Streamlit | [Code](https://github.com/kunal5556/Smart-Dialer) · [Live](https://smartdialer-dashboard.onrender.com) |
 | **Survey Hub** | Create surveys, share a public link, collect responses and see the results as charts | Node.js, Express, EJS, MongoDB, Chart.js | [Code](https://github.com/kunal5556/Survey-Hub) · [Live](https://survey-hub-k2ah.onrender.com) |
 | **Survey Sphere** | Survey platform with four question types, public share links, results aggregated in SQL and shown as charts, and an admin panel | Node.js, Express, EJS, MySQL, Sequelize, Chart.js | [Code](https://github.com/kunal5556/Survey-Sphere) |
-| **EvalPro** | Online examination system with timed exams, auto-submit, automatic grading, a question bank and admin reports | Python, Flask, MySQL, Jinja2, Bootstrap | [Code](https://github.com/kunal5556/EvalPro) |
+| **EvalPro** | Online examination system with timed exams, auto-submit, automatic grading, a question bank and admin reports | Python, MySQL, Bootstrap | [Code](https://github.com/kunal5556/EvalPro) |
 | **QuantumLRET-Sim** | C++ simulator for noisy quantum circuits using low-rank density-matrix evolution, parallelized with OpenMP | C++17, Eigen, OpenMP, CMake | [Code](https://github.com/kunal5556/LRET) |
 
 > Live demos run on free hosting, so the first visit after a quiet period can take up to a minute to load.
