@@ -30,9 +30,9 @@
 | **Quill Base** | Blog and content management system with a rich-text editor, comments, likes and an admin panel | React, Redux Toolkit, MUI, Express, MongoDB, Cloudinary | [Code](https://github.com/kunal5556/Quill-Base) · [Live](https://quill-base-frontend.onrender.com) |
 | **Smart Dialer** | Outbound call dialer where predictive pacing is capped by a deterministic safety controller | Python, FastAPI, MongoDB, Streamlit | [Code](https://github.com/kunal5556/Smart-Dialer) · [Live](https://smartdialer-dashboard.onrender.com) |
 | **Survey Hub** | Create surveys, share a public link, collect responses and see the results as charts | Node.js, Express, EJS, MongoDB, Chart.js | [Code](https://github.com/kunal5556/Survey-Hub) · [Live](https://survey-hub-k2ah.onrender.com) |
+| **Survey Sphere** | Survey platform with four question types, public share links, results aggregated in SQL and shown as charts, and an admin panel | Node.js, Express, EJS, MySQL, Sequelize, Chart.js | [Code](https://github.com/kunal5556/Survey-Sphere) |
+| **EvalPro** | Online examination system with timed exams, auto-submit, automatic grading, a question bank and admin reports | Python, Flask, MySQL, Jinja2, Bootstrap | [Code](https://github.com/kunal5556/EvalPro) |
 | **QuantumLRET-Sim** | C++ simulator for noisy quantum circuits using low-rank density-matrix evolution, parallelized with OpenMP | C++17, Eigen, OpenMP, CMake | [Code](https://github.com/kunal5556/LRET) |
-
-Also worked on: [**Survey Sphere**](https://github.com/Deepanshugangwal009/Survey-Sphere), an online survey platform built with Node.js, Express, MySQL and Sequelize.
 
 > Live demos run on free hosting, so the first visit after a quiet period can take up to a minute to load.
 
@@ -58,6 +58,7 @@ Also worked on: [**Survey Sphere**](https://github.com/Deepanshugangwal009/Surve
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
 <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Flask-3BABC3?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
 <img src="https://img.shields.io/badge/REST%20APIs-FF6C37?style=for-the-badge&logo=openapiinitiative&logoColor=white" alt="REST APIs"/>
 
 **Databases**<br/>
